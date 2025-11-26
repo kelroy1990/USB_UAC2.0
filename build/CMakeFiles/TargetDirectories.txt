@@ -1,0 +1,3 @@
+C:/Users/kelroy/Documents/PersonalProyects/synthesizer/FreeRTOS_AMP_Dual_RTOS/build/CMakeFiles/CM7_Synthesizer.dir
+C:/Users/kelroy/Documents/PersonalProyects/synthesizer/FreeRTOS_AMP_Dual_RTOS/build/CMakeFiles/edit_cache.dir
+C:/Users/kelroy/Documents/PersonalProyects/synthesizer/FreeRTOS_AMP_Dual_RTOS/build/CMakeFiles/rebuild_cache.dir

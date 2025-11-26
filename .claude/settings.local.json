@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(where:*)",
+      "Bash(cmd /c \"dir /s /b C:\\ST\\STM32CubeIDE_2.0.0\\STM32CubeIDE\\plugins\\*make.exe 2>nul\")",
+      "Bash(cmd /c \"dir C:\\ST\\STM32CubeIDE_2.0.0\\STM32CubeIDE\\plugins\\*build* /ad /b\")",
+      "Bash(cmd /c:*)",
+      "Bash(powershell:*)",
+      "Bash(\"C:\\Program Files\\CMake\\bin\\cmake.exe\":*)",
+      "Bash(\"C:\\Program Files\\CMake\\bin\\cmake.exe\" --build \"c:\\Users\\kelroy\\Documents\\PersonalProyects\\synthesizer\\FreeRTOS_AMP_Dual_RTOS\\build\" -j4)",
+      "Bash(\"C:/ST/STM32CubeIDE_2.0.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.100.202509120712/tools/bin/arm-none-eabi-size.exe\" \"c:/Users/kelroy/Documents/PersonalProyects/synthesizer/FreeRTOS_AMP_Dual_RTOS/build/CM7_Synthesizer.elf\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
