@@ -1,0 +1,3 @@
+D:/1.- Personal Proyects/AUDIO_USB/device/system_MIMXRT1052.c:78:6:SystemInit	8	static
+D:/1.- Personal Proyects/AUDIO_USB/device/system_MIMXRT1052.c:136:6:SystemCoreClockUpdate	48	static
+D:/1.- Personal Proyects/AUDIO_USB/device/system_MIMXRT1052.c:241:29:SystemInitHook	4	static

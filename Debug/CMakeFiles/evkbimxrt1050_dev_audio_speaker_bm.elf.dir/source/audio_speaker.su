@@ -1,0 +1,11 @@
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:264:14:USB_DeviceAudioRequest	32	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:656:10:USB_AudioSpeakerBufferSpaceUsed	64	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:678:6:USB_DeviceCalculateFeedback	80	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:831:6:USB_AudioSpeakerPutBuffer	64	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1059:14:USB_DeviceAudioCallback	32	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1176:6:USB_DeviceAudioSpeakerStatusReset	4	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1232:14:USB_DeviceCallback	40	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1732:6:APPInit	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1771:6:USB_AudioCodecTask	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1804:6:USB_AudioSpeakerResetTask	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/audio_speaker.c:1819:5:main	8	static

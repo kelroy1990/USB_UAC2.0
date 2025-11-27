@@ -1,0 +1,3 @@
+D:/1.- Personal Proyects/AUDIO_USB/Debug/CMakeFiles/evkbimxrt1050_dev_audio_speaker_bm.elf.dir
+D:/1.- Personal Proyects/AUDIO_USB/Debug/CMakeFiles/edit_cache.dir
+D:/1.- Personal Proyects/AUDIO_USB/Debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,1450 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "evkbimxrt1050_dev_audio_speaker_bm.elf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"add_link_options",
+			"include",
+			"ENABLE_LANGUAGE",
+			"target_link_libraries",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt",
+			"armgcc.cmake",
+			"Debug/CMakeFiles/4.2.0/CMakeSystem.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"file" : 2,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 6,
+				"parent" : 3
+			},
+			{
+				"file" : 1,
+				"parent" : 4
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 61,
+				"parent" : 5
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 277,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 278,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 279,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 227,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 258,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "   -fstack-usage  -D__REDLIB__           -mfpu=fpv5-d16 -mfloat-abi=hard     -DSDK_DEBUGCONSOLE=1     -std=gnu99     -DCPU_MIMXRT1052DVL6B     -DCPU_MIMXRT1052DVL6B_cm7     -DMCUXPRESSO_SDK     -DXIP_BOOT_HEADER_ENABLE=1     -DXIP_EXTERNAL_FLASH=1     -DUSB_STACK_BM     -DHAL_AUDIO_ISR_PRIORITY=0     -DUSING_SAI     -DMCUX_META_BUILD     -DMIMXRT1052_SERIES     -DOSA_USED     -DSDK_I2C_BASED_COMPONENT_USED=1     -DCODEC_MULTI_ADAPTERS=1     -DCODEC_WM8960_ENABLE     -DUSE_RTOS=0     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -O0     -fno-common     -fmerge-constants     -g3     -mthumb -ffunction-sections -fdata-sections -fno-builtin -imacros \"D:/1.- Personal Proyects/AUDIO_USB/source/mcux_config.h\"     -fstack-usage     -mcpu=cortex-m7     -mthumb "
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 10,
+					"path" : "C:/NXP/MCUXpressoIDE_25.6.136/ide/tools/redlib/include"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/source"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/xip"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/drivers"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/CMSIS"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/CMSIS/m-profile"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/device"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/device/periph"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/utilities"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/lists"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/utilities/str"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/utilities/debug_console_lite"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/codec"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/codec/port"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/i2c"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/uart"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/audio"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/osa/config"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/component/osa"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/usb/include"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/usb/device"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/usb/device/class"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/usb/phy"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/board"
+				},
+				{
+					"backtrace" : 11,
+					"path" : "D:/1.- Personal Proyects/AUDIO_USB/source/config/device/ehci"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				8,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				29,
+				30,
+				33,
+				99,
+				101,
+				103,
+				105,
+				107,
+				109,
+				112,
+				114,
+				116,
+				118,
+				120,
+				122,
+				124,
+				126,
+				128,
+				130,
+				133,
+				135,
+				137,
+				140,
+				142,
+				144,
+				149,
+				151,
+				153,
+				156,
+				158,
+				161,
+				163,
+				165,
+				167,
+				169,
+				171
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "   -fstack-usage  -D__REDLIB__           -mfpu=fpv5-d16 -mfloat-abi=hard     -mcpu=cortex-m7     -mthumb "
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 10,
+					"path" : "C:/NXP/MCUXpressoIDE_25.6.136/ide/tools/redlib/include"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				159
+			]
+		}
+	],
+	"id" : "evkbimxrt1050_dev_audio_speaker_bm.elf::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-fstack-usage  -D__REDLIB__           -mfpu=fpv5-d16 -mfloat-abi=hard     -DSDK_DEBUGCONSOLE=1     -std=gnu99     -DCPU_MIMXRT1052DVL6B     -DCPU_MIMXRT1052DVL6B_cm7     -DMCUXPRESSO_SDK     -DXIP_BOOT_HEADER_ENABLE=1     -DXIP_EXTERNAL_FLASH=1     -DUSB_STACK_BM     -DHAL_AUDIO_ISR_PRIORITY=0     -DUSING_SAI     -DMCUX_META_BUILD     -DMIMXRT1052_SERIES     -DOSA_USED     -DSDK_I2C_BASED_COMPONENT_USED=1     -DCODEC_MULTI_ADAPTERS=1     -DCODEC_WM8960_ENABLE     -DUSE_RTOS=0     -DCR_INTEGER_PRINTF     -DPRINTF_FLOAT_ENABLE=0     -D__MCUXPRESSO     -D__USE_CMSIS     -DDEBUG     -O0     -fno-common     -fmerge-constants     -g3     -mthumb -ffunction-sections -fdata-sections -fno-builtin -imacros \"D:/1.- Personal Proyects/AUDIO_USB/source/mcux_config.h\"     -fstack-usage     -mcpu=cortex-m7     -mthumb",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-mfpu=fpv5-d16 -mfloat-abi=hard     -specs=redlib.specs     -nostdlib     -Xlinker     -no-warn-rwx-segments     -Xlinker     -Map=output.map     -Xlinker     --gc-sections     -Xlinker     -print-memory-usage     -Xlinker     --sort-section=alignment     -Xlinker     --cref     -mcpu=cortex-m7     -mthumb     -T\"D:/1.- Personal Proyects/AUDIO_USB/evkbimxrt1050_dev_audio_speaker_bm_Debug.ld\"",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "-Wl,--no-warn-rwx-segments",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 7,
+				"fragment" : "-Wl,--start-group",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "-lcr_c -lcr_eabihelpers -lgcc -lcr_nohost_nf",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "-Wl,--end-group",
+				"role" : "libraries"
+			}
+		],
+		"language" : "C"
+	},
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 7,
+			"fragment" : "-Wl,--start-group"
+		},
+		{
+			"backtrace" : 8,
+			"fragment" : "-lcr_c -lcr_eabihelpers -lgcc -lcr_nohost_nf"
+		},
+		{
+			"backtrace" : 9,
+			"fragment" : "-Wl,--end-group"
+		}
+	],
+	"name" : "evkbimxrt1050_dev_audio_speaker_bm.elf",
+	"nameOnDisk" : "evkbimxrt1050_dev_audio_speaker_bm.elf",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				9,
+				11,
+				13,
+				15,
+				17,
+				19,
+				21,
+				23,
+				25,
+				27,
+				28,
+				31,
+				32,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				100,
+				102,
+				104,
+				106,
+				108,
+				110,
+				111,
+				113,
+				115,
+				117,
+				119,
+				121,
+				123,
+				125,
+				127,
+				129,
+				131,
+				132,
+				134,
+				136,
+				138,
+				139,
+				141,
+				143,
+				145,
+				146,
+				147,
+				148,
+				150,
+				152,
+				154,
+				155,
+				157,
+				160,
+				162,
+				164,
+				166,
+				168,
+				170
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				8,
+				10,
+				12,
+				14,
+				16,
+				18,
+				20,
+				22,
+				24,
+				26,
+				29,
+				30,
+				33,
+				99,
+				101,
+				103,
+				105,
+				107,
+				109,
+				112,
+				114,
+				116,
+				118,
+				120,
+				122,
+				124,
+				126,
+				128,
+				130,
+				133,
+				135,
+				137,
+				140,
+				142,
+				144,
+				149,
+				151,
+				153,
+				156,
+				158,
+				161,
+				163,
+				165,
+				167,
+				169,
+				171
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				159
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/core_cm7.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_version.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_gcc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/cmsis_compiler.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/m-profile/cmsis_gcc_m.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/m-profile/armv7m_mpu.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "CMSIS/m-profile/armv7m_cachel1.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/clock_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/clock_config.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "board/board.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "board/board.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "codec/fsl_wm8960.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "codec/fsl_wm8960.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "codec/fsl_codec_i2c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "codec/fsl_codec_i2c.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "codec/fsl_codec_common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "codec/fsl_codec_common.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "codec/port/fsl_codec_adapter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "codec/port/fsl_codec_adapter.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "codec/port/wm8960/fsl_codec_wm8960_adapter.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "codec/port/wm8960/fsl_codec_wm8960_adapter.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/uart/fsl_adapter_uart.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/uart/fsl_adapter_lpuart.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/osa/fsl_os_abstraction_bm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/osa/fsl_os_abstraction_bm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/osa/fsl_os_abstraction.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/i2c/fsl_adapter_lpi2c.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/i2c/fsl_adapter_i2c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/lists/fsl_component_generic_list.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/lists/fsl_component_generic_list.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "component/audio/fsl_adapter_sai.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "component/audio/fsl_adapter_audio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/system_MIMXRT1052.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "device/system_MIMXRT1052.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MIMXRT1052_features.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MIMXRT1052_COMMON.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/MIMXRT1052.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/fsl_device_registers.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_XTALOSC24M.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_XBARB.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_XBARA.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_WDOG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USDHC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USB_ANALOG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBPHY.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USBNC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_USB.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TSC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TRNG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TMR.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_TEMPMON.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SRC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SPDIF.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SNVS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_SEMC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_RTWDOG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ROMC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PXP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PWM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PMU.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PIT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_PGC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_OCOTP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPUART.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPSPI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LPI2C.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_LCDIF.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_KPP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_IOMUXC_SNVS_GPR.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_IOMUXC_SNVS.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_IOMUXC_GPR.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_IOMUXC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_I2S.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_GPT.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_GPIO.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_GPC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FLEXSPI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FLEXRAM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_FLEXIO.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_EWM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ENET.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ENC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DMAMUX.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DMA.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DCP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_DCDC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CSU.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CSI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CMP.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CM7_MCM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CCM_ANALOG.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CCM.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_CAN.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_BEE.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_AOI.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_AIPSTZ.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ADC_ETC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "device/periph/PERI_ADC.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_src.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_src.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_sai_edma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_sai_edma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_sai.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_sai.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_pmu.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_pmu.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpuart.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpuart.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_lpi2c.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_lpi2c.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_iomuxc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpio.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_gpc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_gpc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_edma.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_edma.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_dmamux.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_dmamux.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_dcdc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_dcdc.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common_arm.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common_arm.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_common.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_common.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_clock.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_clock.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "drivers/fsl_cache.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "drivers/fsl_cache.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/usb_device_descriptor.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/usb_device_descriptor.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/usb_device_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/usb_audio_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/semihost_hardfault.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/pin_mux.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/pin_mux.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/mcux_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/hardware_init.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/fsl_os_abstraction_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/audio_speaker.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "source/audio_speaker.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "source/app.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "startup/startup_mimxrt1052.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/phy/usb_phy.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/phy/usb_phy.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/include/usb_spec.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/include/usb_misc.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/include/usb.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/usb_device_ehci.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/device/usb_device_ehci.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/usb_device_dci.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/device/usb_device_dci.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/usb_device_ch9.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/device/usb_device_ch9.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/usb_device.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/class/usb_device_class.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/device/class/usb_device_class.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "usb/device/class/usb_device_audio.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "usb/device/class/usb_device_audio.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 1,
+			"path" : "utilities/fsl_memcpy.S",
+			"sourceGroupIndex" : 2
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/fsl_assert.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/fsl_assert.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/str/fsl_str.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/str/fsl_str.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "utilities/debug_console_lite/fsl_debug_console.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "utilities/debug_console_lite/fsl_debug_console.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "xip/fsl_flexspi_nor_boot.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "xip/fsl_flexspi_nor_boot.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "xip/evkbimxrt1050_flexspi_nor_config.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "xip/evkbimxrt1050_flexspi_nor_config.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "xip/dcd.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "xip/dcd.c",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "EXECUTABLE"
+}

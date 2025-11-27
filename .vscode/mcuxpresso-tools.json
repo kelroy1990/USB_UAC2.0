@@ -1,0 +1,15 @@
+{
+  "version": "25.3",
+  "toolchainPath": "C:\\NXP\\MCUXpressoIDE_25.6.136\\ide\\tools",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-freestanding",
+  "sdk": {
+    "version": "25.06.00",
+    "boardId": "evkbimxrt1050",
+    "path": "",
+    "deviceId": "MIMXRT1052xxxxB",
+    "coreId": "core0_MIMXRT1052xxxxB"
+  }
+}

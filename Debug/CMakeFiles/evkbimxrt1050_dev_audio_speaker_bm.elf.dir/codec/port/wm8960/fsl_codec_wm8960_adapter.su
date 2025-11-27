@@ -1,0 +1,10 @@
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:77:10:HAL_CODEC_WM8960_Init	32	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:98:10:HAL_CODEC_WM8960_Deinit	16	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:114:10:HAL_CODEC_WM8960_SetFormat	24	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:130:10:HAL_CODEC_WM8960_SetVolume	32	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:185:10:HAL_CODEC_WM8960_SetMute	32	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:215:10:HAL_CODEC_WM8960_SetPower	24	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:234:10:HAL_CODEC_WM8960_SetRecordChannel	24	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:247:10:HAL_CODEC_WM8960_SetRecord	16	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:260:10:HAL_CODEC_WM8960_SetPlay	16	static
+D:/1.- Personal Proyects/AUDIO_USB/codec/port/wm8960/fsl_codec_wm8960_adapter.c:277:10:HAL_CODEC_WM8960_ModuleControl	24	static

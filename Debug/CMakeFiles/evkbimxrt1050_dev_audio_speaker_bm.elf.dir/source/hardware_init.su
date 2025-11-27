@@ -1,0 +1,14 @@
+D:/1.- Personal Proyects/AUDIO_USB/CMSIS/core_cm7.h:2013:22:__NVIC_EnableIRQ	16	static
+D:/1.- Personal Proyects/AUDIO_USB/CMSIS/core_cm7.h:2143:22:__NVIC_SetPriority	16	static
+D:/1.- Personal Proyects/AUDIO_USB/drivers/fsl_clock.h:1377:20:CLOCK_SetMux	24	static
+D:/1.- Personal Proyects/AUDIO_USB/drivers/fsl_clock.h:1429:20:CLOCK_SetDiv	24	static
+D:/1.- Personal Proyects/AUDIO_USB/drivers/fsl_common_arm.h:672:24:EnableIRQ	24	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:76:6:BOARD_EnableSaiMclkOutput	16	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:88:6:BOARD_InitHardware	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:142:6:BOARD_Codec_Init	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:150:13:txCallback	40	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:204:6:AUDIO_DMA_EDMA_Start	16	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:215:6:USB_OTG1_IRQHandler	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:220:6:USB_OTG2_IRQHandler	8	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:225:6:USB_DeviceClockInit	16	static
+D:/1.- Personal Proyects/AUDIO_USB/source/hardware_init.c:245:6:USB_DeviceIsrEnable	16	static

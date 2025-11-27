@@ -1,0 +1,4 @@
+D:/1.- Personal Proyects/AUDIO_USB/source/usb_device_descriptor.c:983:14:USB_DeviceGetDeviceDescriptor	16	static
+D:/1.- Personal Proyects/AUDIO_USB/source/usb_device_descriptor.c:1001:14:USB_DeviceGetConfigurationDescriptor	16	static
+D:/1.- Personal Proyects/AUDIO_USB/source/usb_device_descriptor.c:1023:14:USB_DeviceGetStringDescriptor	24	static
+D:/1.- Personal Proyects/AUDIO_USB/source/usb_device_descriptor.c:1064:14:USB_DeviceSetSpeed	24	static

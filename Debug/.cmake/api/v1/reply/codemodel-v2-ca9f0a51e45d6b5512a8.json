@@ -1,0 +1,61 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "evkbimxrt1050_dev_audio_speaker_bm",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "evkbimxrt1050_dev_audio_speaker_bm.elf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-evkbimxrt1050_dev_audio_speaker_bm.elf-Debug-679b7c72bc178c669908.json",
+					"name" : "evkbimxrt1050_dev_audio_speaker_bm.elf",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/1.- Personal Proyects/AUDIO_USB/Debug",
+		"source" : "D:/1.- Personal Proyects/AUDIO_USB"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}
